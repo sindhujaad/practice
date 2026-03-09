@@ -1,2 +1,2 @@
-print("Hello World heyya")
+print("Hello World")
 print("Added a print statement")
